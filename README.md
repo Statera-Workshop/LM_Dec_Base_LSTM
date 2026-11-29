@@ -1,10 +1,3 @@
-<!-- PAI-SG-LINKS:BEGIN -->
-## Project Links
-
-- [Project Portal](https://statera-workshop.github.io/#repo-lm_dec_base_lstm)
-- [Statera Workshop Portal](https://statera-workshop.github.io/)
-<!-- PAI-SG-LINKS:END -->
-
 # LM_Dec_Base_LSTM
 
 LSTM - Base family, decoder-only byte-level language model, standardised in the Statera Working Group Language Model library.
@@ -31,6 +24,8 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 - Causality check: pass (largest change of earlier outputs 0.0e+00)
 - Overfit check (4 x 256 bytes): 5.651 -> 0.002 nats, pass
 - LM-02 enwik8 (200M tokens): valid 1.588 / test 1.595 bits per byte
+- LM-02 enwik8 (200M tokens, seed 2): valid 1.590 / test 1.591 bits per byte
+- LM-02 enwik8 (200M tokens, seed 3): valid 1.588 / test 1.595 bits per byte
 - LM-02 enwik8 (1B tokens): valid 1.487 / test 1.508 bits per byte
 - Peak GPU memory at length 2048 (batch 1): train 201 MB, inference 87 MB
 - Peak GPU memory at length 8192 (batch 1): train 477 MB, inference 127 MB
